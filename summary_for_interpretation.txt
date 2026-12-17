@@ -1,0 +1,186 @@
+SUMMARY OF RESULTS (generated automatically)
+
+== SAMPLE GROUPS ==
+
+Normal     DR 
+    20     39 
+
+== DIFFERENTIALLY EXPRESSED GENES ==
+Diabetic retinopathy vs normal: 707 genes (higher in DR: 441 | lower in DR: 266 )
+High vs low circadian score: 763 genes (higher in high-score samples: 391 | lower: 372 )
+
+== PCA: SHARE OF VARIATION EXPLAINED BY THE FIRST 5 COMPONENTS (%) ==
+[1] 34.3 18.7 10.3  7.7  2.8
+
+== CIRCADIAN SCORE GROUPS BY DISEASE GROUP ==
+        Circadian_group
+DR_group Low High
+  Normal   6   14
+  DR      24   15
+
+== WGCNA MODULE-TRAIT TABLE ==
+                 module    cor_group     p_group      cor_CR         p_CR
+MEgrey           MEgrey  0.398672457 0.001762931 -0.55706554 4.597544e-06
+MEbrown         MEbrown  0.327741389 0.011277566  0.10593059 4.245750e-01
+MEyellow       MEyellow  0.214339601 0.103068738 -0.18810020 1.536716e-01
+MEturquoise MEturquoise -0.175341369 0.184071381 -0.22836735 8.191855e-02
+MEmagenta     MEmagenta -0.087345881 0.510653514  0.30905792 1.723028e-02
+MEred             MEred -0.070643340 0.594949858  0.48455919 1.006850e-04
+MEgreen         MEgreen  0.045329087 0.733175136  0.54047119 9.931667e-06
+MEblue           MEblue  0.024939469 0.851273259  0.25419599 5.204242e-02
+MEblack         MEblack  0.019266675 0.884839479  0.06244953 6.384410e-01
+MEpink           MEpink -0.003710681 0.977747872  0.09863550 4.573373e-01
+Key modules: brown | genes in key modules: 504 
+
+== OVERLAP GENES (all three analyses) ==
+[1] "COL1A2"    "ZPLD1"     "LINC01508" "ANO1"      "IGFN1"     "SH3TC2-DT"
+
+== GENE ONTOLOGY ==
+                                                                       Description GeneRatio Count   p.adjust geneID
+GO:0005247                                 voltage-gated chloride channel activity       1/3     1 0.01445627   ANO1
+GO:0048407                                  platelet-derived growth factor binding       1/3     1 0.01445627 COL1A2
+GO:0005229                 intracellularly calcium-gated chloride channel activity       1/3     1 0.01445627   ANO1
+GO:0008308                         voltage-gated monoatomic anion channel activity       1/3     1 0.01445627   ANO1
+GO:0141147                          intracellularly calcium-gated channel activity       1/3     1 0.01445627   ANO1
+GO:0005227                               calcium-activated cation channel activity       1/3     1 0.01739361   ANO1
+GO:0022839                                   monoatomic ion-gated channel activity       1/3     1 0.01777112   ANO1
+GO:0030020 extracellular matrix structural constituent conferring tensile strength       1/3     1 0.02004911 COL1A2
+GO:0099095                          ligand-gated monoatomic anion channel activity       1/3     1 0.02004911   ANO1
+GO:0005254                                               chloride channel activity       1/3     1 0.02874533   ANO1
+GO:0046332                                                            SMAD binding       1/3     1 0.02874533 COL1A2
+GO:0005253                                       monoatomic anion channel activity       1/3     1 0.03132779   ANO1
+GO:0015108                             chloride transmembrane transporter activity       1/3     1 0.03285409   ANO1
+GO:0019838                                                   growth factor binding       1/3     1 0.03285409 COL1A2
+GO:0002020                                                        protease binding       1/3     1 0.03285409 COL1A2
+GO:0099094                         ligand-gated monoatomic cation channel activity       1/3     1 0.03285409   ANO1
+GO:0008509                     monoatomic anion transmembrane transporter activity       1/3     1 0.03285409   ANO1
+GO:0005244                           voltage-gated monoatomic ion channel activity       1/3     1 0.03382455   ANO1
+GO:0022832                                          voltage-gated channel activity       1/3     1 0.03382455   ANO1
+GO:0005201                             extracellular matrix structural constituent       1/3     1 0.03382455 COL1A2
+GO:0015276                            ligand-gated monoatomic ion channel activity       1/3     1 0.03382455   ANO1
+GO:0022834                                           ligand-gated channel activity       1/3     1 0.03382455   ANO1
+
+== LASSO / WILCOXON TABLE ==
+       gene   p_wilcox mean_DR_minus_Normal   p_adj_BH
+1     ZPLD1 0.02158296            0.4340119 0.04054538
+3     IGFN1 0.03040903            0.3081884 0.04054538
+4 SH3TC2-DT 0.03040903            0.2521350 0.04054538
+2 LINC01508 0.04735115            0.2543796 0.04735115
+
+== KEY GENES ==
+ZPLD1 LINC01508 IGFN1 SH3TC2-DT 
+
+== KEY GENES: DESeq2 result (log2 fold change > 0 means higher in DR) ==
+          log2FoldChange     pvalue       padj
+ZPLD1          0.5276871 0.01039470 0.11670811
+LINC01508      0.5747331 0.02861140 0.19121802
+IGFN1          0.9283132 0.00263389 0.06278935
+SH3TC2-DT      0.6156164 0.01212250 0.12605107
+
+== HALLMARK PATHWAYS (gene set enrichment) ==
+                                                                                   ID       NES       pvalue     p.adjust
+HALLMARK_OXIDATIVE_PHOSPHORYLATION                 HALLMARK_OXIDATIVE_PHOSPHORYLATION -2.152987 4.217165e-10 2.108582e-08
+HALLMARK_MTORC1_SIGNALING                                   HALLMARK_MTORC1_SIGNALING -2.129155 3.039379e-09 7.598448e-08
+HALLMARK_INTERFERON_ALPHA_RESPONSE                 HALLMARK_INTERFERON_ALPHA_RESPONSE  2.127675 6.287645e-07 1.047941e-05
+HALLMARK_COAGULATION                                             HALLMARK_COAGULATION  1.969708 6.360675e-06 7.950844e-05
+HALLMARK_PROTEIN_SECRETION                                 HALLMARK_PROTEIN_SECRETION -1.823378 1.532489e-04 1.532489e-03
+HALLMARK_DNA_REPAIR                                               HALLMARK_DNA_REPAIR  1.697944 4.335960e-04 3.572833e-03
+HALLMARK_PI3K_AKT_MTOR_SIGNALING                     HALLMARK_PI3K_AKT_MTOR_SIGNALING -1.672103 3.073687e-03 1.536844e-02
+HALLMARK_NOTCH_SIGNALING                                     HALLMARK_NOTCH_SIGNALING  1.659037 7.742649e-03 2.765232e-02
+HALLMARK_CHOLESTEROL_HOMEOSTASIS                     HALLMARK_CHOLESTEROL_HOMEOSTASIS -1.649471 4.133741e-03 1.620915e-02
+HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION  1.590914 5.001967e-04 3.572833e-03
+HALLMARK_MITOTIC_SPINDLE                                     HALLMARK_MITOTIC_SPINDLE -1.542960 8.758761e-04 5.474225e-03
+HALLMARK_HEME_METABOLISM                                     HALLMARK_HEME_METABOLISM -1.518141 2.477310e-03 1.376283e-02
+HALLMARK_INTERFERON_GAMMA_RESPONSE                 HALLMARK_INTERFERON_GAMMA_RESPONSE  1.460051 4.214380e-03 1.620915e-02
+HALLMARK_COMPLEMENT                                               HALLMARK_COMPLEMENT  1.458599 4.086558e-03 1.620915e-02
+
+== IMMUNE CELLS: DR vs NORMAL ==
+                             cell           p   p_adj_BH
+21                      Th1_cells 0.003459870 0.04950503
+24                     Treg_cells 0.003808079 0.04950503
+22                     Th17_cells 0.008992825 0.07793782
+13                       NK_cells 0.026796240 0.16484538
+15                        T_cells 0.031701034 0.16484538
+25                   Angiogenesis 0.042099102 0.18242944
+10                    Neutrophils 0.064045017 0.23788149
+1       activated_Dendritic_cells 0.082301653 0.24618608
+2                         B_cells 0.085218260 0.24618608
+16                 T_helper_cells 0.101051246 0.26273324
+3                     CD8_T_cells 0.135240505 0.30230334
+23                      Th2_cells 0.139524619 0.30230334
+6                     Eosinophils 0.172429336 0.34485867
+20            T_gamma_delta_cells 0.248021346 0.46061107
+9                      Mast_cells 0.275286673 0.47716357
+12               NK_CD56dim_cells 0.335645094 0.54542328
+18        T_effector_memory_cells 0.360286453 0.55102634
+14   plasmacytoid_Dendritic_cells 0.433488908 0.62615065
+19      T_follicular_helper_cells 0.530252880 0.70296114
+4                 Citotoxic_cells 0.540739340 0.70296114
+5                 Dendritic_cells 0.583675851 0.72264629
+8                     Macrophages 0.628108587 0.74231015
+17         T_central_memory_cells 0.662336702 0.74872845
+11            NK_CD56bright_cells 0.732849802 0.79392062
+7        immature_Dendritic_cells 0.769000486 0.79976051
+26 Antigen_presentation_machinery 0.817966582 0.81796658
+
+== KEY GENE vs IMMUNE CELL SPEARMAN rho ==
+          activated_Dendritic_cells B_cells CD8_T_cells Citotoxic_cells Dendritic_cells Eosinophils immature_Dendritic_cells Macrophages Mast_cells
+ZPLD1                          0.47    0.10       -0.20            0.00            0.14       -0.13                     0.27        0.11       0.15
+LINC01508                      0.49   -0.12       -0.34           -0.61           -0.56        0.41                    -0.32       -0.06      -0.49
+IGFN1                          0.42    0.11       -0.31           -0.25           -0.10        0.51                     0.02        0.36      -0.18
+SH3TC2-DT                      0.48   -0.04       -0.33           -0.12           -0.15        0.09                     0.26        0.13      -0.11
+          Neutrophils NK_CD56bright_cells NK_CD56dim_cells NK_cells plasmacytoid_Dendritic_cells T_cells T_helper_cells T_central_memory_cells
+ZPLD1           -0.09                0.24            -0.28     0.08                         0.20    0.57           0.03                   0.19
+LINC01508       -0.05               -0.36             0.20     0.71                        -0.37    0.50           0.46                  -0.14
+IGFN1            0.25               -0.07             0.15     0.63                        -0.25    0.24           0.19                  -0.08
+SH3TC2-DT       -0.01               -0.05             0.19     0.35                         0.01    0.39           0.18                   0.09
+          T_effector_memory_cells T_follicular_helper_cells T_gamma_delta_cells Th1_cells Th17_cells Th2_cells Treg_cells Angiogenesis
+ZPLD1                       -0.13                      0.01                0.06     -0.05      -0.23     -0.22       0.22         0.18
+LINC01508                    0.18                     -0.53               -0.65     -0.68      -0.20     -0.68       0.46        -0.36
+IGFN1                        0.26                     -0.37               -0.43     -0.35       0.06     -0.52       0.38         0.01
+SH3TC2-DT                   -0.01                     -0.22               -0.26     -0.32      -0.15     -0.42       0.51         0.09
+          Antigen_presentation_machinery
+ZPLD1                               0.19
+LINC01508                          -0.24
+IGFN1                               0.04
+SH3TC2-DT                           0.17
+
+== KEY GENE vs IMMUNE CELL SPEARMAN p-values ==
+          activated_Dendritic_cells B_cells CD8_T_cells Citotoxic_cells Dendritic_cells Eosinophils immature_Dendritic_cells Macrophages Mast_cells
+ZPLD1                       0.00017    0.44      0.1200         9.8e-01         2.9e-01     3.2e-01                    0.040      0.4000     0.2500
+LINC01508                   0.00010    0.37      0.0095         4.6e-07         6.0e-06     1.5e-03                    0.013      0.6800     0.0001
+IGFN1                       0.00098    0.41      0.0180         6.1e-02         4.7e-01     5.6e-05                    0.900      0.0048     0.1600
+SH3TC2-DT                   0.00014    0.77      0.0120         3.7e-01         2.5e-01     5.0e-01                    0.045      0.3400     0.3900
+          Neutrophils NK_CD56bright_cells NK_CD56dim_cells NK_cells plasmacytoid_Dendritic_cells T_cells T_helper_cells T_central_memory_cells
+ZPLD1           0.510              0.0680            0.031  5.5e-01                       0.1400 4.0e-06        0.83000                   0.15
+LINC01508       0.690              0.0054            0.120  0.0e+00                       0.0039 8.1e-05        0.00031                   0.29
+IGFN1           0.052              0.5800            0.250  2.1e-07                       0.0530 7.3e-02        0.15000                   0.53
+SH3TC2-DT       0.950              0.7300            0.150  6.1e-03                       0.9400 2.3e-03        0.17000                   0.49
+          T_effector_memory_cells T_follicular_helper_cells T_gamma_delta_cells Th1_cells Th17_cells Th2_cells Treg_cells Angiogenesis
+ZPLD1                       0.320                   9.2e-01             6.7e-01   7.2e-01      0.081   9.8e-02    8.7e-02       0.1800
+LINC01508                   0.180                   2.6e-05             7.7e-08   1.1e-08      0.130   1.1e-08    2.3e-04       0.0051
+IGFN1                       0.048                   3.7e-03             8.2e-04   6.1e-03      0.650   3.7e-05    3.4e-03       0.9600
+SH3TC2-DT                   0.930                   1.0e-01             5.1e-02   1.3e-02      0.260   9.3e-04    3.2e-05       0.5200
+          Antigen_presentation_machinery
+ZPLD1                               0.15
+LINC01508                           0.07
+IGFN1                               0.74
+SH3TC2-DT                           0.19
+
+== TOP CHEMICALS (Comparative Toxicogenomics Database) ==
+                    ChemicalName n_key_genes                           genes n_interactions
+1               Cadmium Chloride           4 IGFN1;LINC01508;SH3TC2-DT;ZPLD1              4
+2                 Benzo(a)pyrene           3           IGFN1;LINC01508;ZPLD1              5
+3                   Okadaic Acid           3       IGFN1;LINC01508;SH3TC2-DT              3
+4                  Valproic Acid           2                     IGFN1;ZPLD1              4
+5                   Aflatoxin B1           2                 LINC01508;ZPLD1              3
+6                    bisphenol S           2                     IGFN1;ZPLD1              3
+7                   aflatoxin B2           2                     IGFN1;ZPLD1              2
+8            aristolochic acid I           2                 IGFN1;LINC01508              2
+9                 Gold Compounds           2                 IGFN1;SH3TC2-DT              2
+10              (+)-JQ1 compound           2                     IGFN1;ZPLD1              2
+11 perfluorooctane sulfonic acid           2                     IGFN1;ZPLD1              2
+12                   Resveratrol           2                 SH3TC2-DT;ZPLD1              2
+13               sodium arsenite           2                 IGFN1;LINC01508              2
+14                   Fulvestrant           1                           ZPLD1              3
+15           Lipopolysaccharides           1                       SH3TC2-DT              2

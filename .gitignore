@@ -1,0 +1,15 @@
+# Large or downloadable data (the script downloads these)
+data/GSE160306/
+data/CTD_chem_gene_ixns.csv.gz
+
+# Installers, papers, and personal working files
+*.exe
+Identification of key genes modules*.pdf
+retina_gene_expression_plots-v4.pdf
+tools and sample source.xlsx
+
+# R and Office clutter
+.Rhistory
+.RData
+.Rproj.user/
+~$*

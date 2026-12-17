@@ -1,0 +1,65 @@
+source,target,effect
+"4-(5-benzo(1,3)dioxol-5-yl-4-pyridin-2-yl-1H-imidazol-2-yl)benzamide",ZPLD1,inhibitory
+abrine,IGFN1,stimulatory
+Aflatoxin B1,LINC01508,other
+Aflatoxin B1,ZPLD1,other
+aflatoxin B2,IGFN1,other
+aflatoxin B2,ZPLD1,other
+aristolochic acid I,IGFN1,inhibitory
+aristolochic acid I,LINC01508,stimulatory
+Arsenic,IGFN1,other
+Benzo(a)pyrene,IGFN1,other
+Benzo(a)pyrene,LINC01508,other
+Benzo(a)pyrene,ZPLD1,inhibitory
+benzo(e)pyrene,IGFN1,other
+bisphenol A,ZPLD1,other
+bisphenol S,IGFN1,inhibitory
+bisphenol S,ZPLD1,other
+Cadmium,ZPLD1,inhibitory
+Cadmium Chloride,IGFN1,stimulatory
+Cadmium Chloride,LINC01508,stimulatory
+Cadmium Chloride,SH3TC2-DT,inhibitory
+Cadmium Chloride,ZPLD1,inhibitory
+Copper,SH3TC2-DT,inhibitory
+dorsomorphin,ZPLD1,inhibitory
+Doxorubicin,ZPLD1,inhibitory
+Endosulfan,ZPLD1,inhibitory
+Estradiol,LINC01508,inhibitory
+Fulvestrant,ZPLD1,other
+Gold Compounds,IGFN1,stimulatory
+Gold Compounds,SH3TC2-DT,stimulatory
+(+)-JQ1 compound,IGFN1,stimulatory
+(+)-JQ1 compound,ZPLD1,inhibitory
+Lipopolysaccharides,SH3TC2-DT,inhibitory
+Lipopolysaccharides,SH3TC2-DT,stimulatory
+Medroxyprogesterone Acetate,ZPLD1,stimulatory
+Methapyrilene,IGFN1,other
+methylmercuric chloride,ZPLD1,inhibitory
+NVP-BKM120,SH3TC2-DT,inhibitory
+Okadaic Acid,IGFN1,stimulatory
+Okadaic Acid,LINC01508,inhibitory
+Okadaic Acid,SH3TC2-DT,stimulatory
+Oxygen,IGFN1,stimulatory
+perfluoro-n-nonanoic acid,ZPLD1,inhibitory
+perfluorooctane sulfonic acid,IGFN1,stimulatory
+perfluorooctane sulfonic acid,ZPLD1,inhibitory
+perfluorooctanoic acid,ZPLD1,inhibitory
+Plant Extracts,ZPLD1,inhibitory
+Propofol,LINC01508,inhibitory
+Resveratrol,SH3TC2-DT,inhibitory
+Resveratrol,ZPLD1,inhibitory
+Rotenone,IGFN1,stimulatory
+"S-(1,2-dichlorovinyl)cysteine",SH3TC2-DT,stimulatory
+sodium arsenite,IGFN1,stimulatory
+sodium arsenite,LINC01508,stimulatory
+sotorasib,SH3TC2-DT,inhibitory
+sulforaphane,IGFN1,stimulatory
+Tetrachlorodibenzodioxin,ZPLD1,stimulatory
+titanium dioxide,SH3TC2-DT,stimulatory
+Tobacco Smoke Pollution,ZPLD1,stimulatory
+trametinib,SH3TC2-DT,inhibitory
+trichostatin A,ZPLD1,inhibitory
+tris(2-butoxyethyl) phosphate,IGFN1,other
+Valproic Acid,IGFN1,other
+Valproic Acid,ZPLD1,inhibitory
+Valproic Acid,ZPLD1,other

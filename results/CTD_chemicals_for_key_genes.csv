@@ -1,0 +1,46 @@
+ChemicalName,n_key_genes,genes,n_interactions
+Cadmium Chloride,4,IGFN1;LINC01508;SH3TC2-DT;ZPLD1,4
+Benzo(a)pyrene,3,IGFN1;LINC01508;ZPLD1,5
+Okadaic Acid,3,IGFN1;LINC01508;SH3TC2-DT,3
+Valproic Acid,2,IGFN1;ZPLD1,4
+Aflatoxin B1,2,LINC01508;ZPLD1,3
+bisphenol S,2,IGFN1;ZPLD1,3
+aflatoxin B2,2,IGFN1;ZPLD1,2
+aristolochic acid I,2,IGFN1;LINC01508,2
+Gold Compounds,2,IGFN1;SH3TC2-DT,2
+(+)-JQ1 compound,2,IGFN1;ZPLD1,2
+perfluorooctane sulfonic acid,2,IGFN1;ZPLD1,2
+Resveratrol,2,SH3TC2-DT;ZPLD1,2
+sodium arsenite,2,IGFN1;LINC01508,2
+Fulvestrant,1,ZPLD1,3
+Lipopolysaccharides,1,SH3TC2-DT,2
+"4-(5-benzo(1,3)dioxol-5-yl-4-pyridin-2-yl-1H-imidazol-2-yl)benzamide",1,ZPLD1,1
+abrine,1,IGFN1,1
+Arsenic,1,IGFN1,1
+benzo(e)pyrene,1,IGFN1,1
+bisphenol A,1,ZPLD1,1
+Cadmium,1,ZPLD1,1
+Copper,1,SH3TC2-DT,1
+dorsomorphin,1,ZPLD1,1
+Doxorubicin,1,ZPLD1,1
+Endosulfan,1,ZPLD1,1
+Estradiol,1,LINC01508,1
+Medroxyprogesterone Acetate,1,ZPLD1,1
+Methapyrilene,1,IGFN1,1
+methylmercuric chloride,1,ZPLD1,1
+NVP-BKM120,1,SH3TC2-DT,1
+Oxygen,1,IGFN1,1
+perfluoro-n-nonanoic acid,1,ZPLD1,1
+perfluorooctanoic acid,1,ZPLD1,1
+Plant Extracts,1,ZPLD1,1
+Propofol,1,LINC01508,1
+Rotenone,1,IGFN1,1
+"S-(1,2-dichlorovinyl)cysteine",1,SH3TC2-DT,1
+sotorasib,1,SH3TC2-DT,1
+sulforaphane,1,IGFN1,1
+Tetrachlorodibenzodioxin,1,ZPLD1,1
+titanium dioxide,1,SH3TC2-DT,1
+Tobacco Smoke Pollution,1,ZPLD1,1
+trametinib,1,SH3TC2-DT,1
+trichostatin A,1,ZPLD1,1
+tris(2-butoxyethyl) phosphate,1,IGFN1,1
